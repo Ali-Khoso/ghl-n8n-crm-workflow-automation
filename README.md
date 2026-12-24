@@ -48,9 +48,20 @@ n8n · GoHighLevel / LeadConnector API · JavaScript · REST APIs · JSON · Web
 - `examples/webhook-payload.json` — placeholder webhook payload.
 - `assets/workflow-overview.png` — presentation image.
 
+## Download the project
+
+**Clone it with Git:**
+
+```bash
+git clone https://github.com/Ali-Khoso/ghl-n8n-crm-workflow-automation.git
+cd ghl-n8n-crm-workflow-automation
+```
+
+**Or download it without Git:** click the green **Code** button at the top of this page, choose **Download ZIP**, extract it and open the `ghl-n8n-crm-workflow-automation-main` folder.
+
 ## Setup
 
-1. Import the workflow JSON into n8n. It is inactive by default.
+1. In n8n, import `workflows/crm-workflow-automation.json` from the downloaded folder. It is inactive by default.
 2. Create an n8n Header Auth credential with header name `Authorization` and value `Bearer YOUR_PRIVATE_INTEGRATION_TOKEN`. Select it on all four HTTP Request nodes. Never embed the token in the exported JSON.
 3. Replace `YOUR_GHL_WORKFLOW_ID` in the enrollment URL with your destination workflow ID.
 4. Configure the required opportunity and contact custom fields. Map the symbolic keys in the export to the actual field identifiers and response formats in your GHL account.
